@@ -1,0 +1,5 @@
+{
+  "name": "App Concept Generator",
+  "description": "A UX design and business strategy tool that generates detailed mobile app concepts for small businesses using Gemini. Users input their business type, customer problems, and goals to receive a tailored app proposal.",
+  "requestFramePermissions": []
+}
